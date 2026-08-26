@@ -4,7 +4,8 @@ A recreation of the classic **Space Invaders** arcade game built in **C++ using 
 
 The game features multiple types of enemies, player movement and shooting, scoring, lives, defensive barriers, and a bonus UFO enemy.
 
-![Space Invaders Gameplay](screenshots/gameplay.png)
+<img width="1625" height="1123" alt="Screenshot 2026-08-25 222041" src="https://github.com/user-attachments/assets/bcf0e2da-ad31-4024-b343-123bf476a729" />
+
 
 ## Features
 
